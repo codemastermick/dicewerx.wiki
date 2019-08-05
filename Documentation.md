@@ -1,0 +1,1 @@
+For the most current documentation, see [here](https://codemastermick.github.io/dicewerx/index.html).
